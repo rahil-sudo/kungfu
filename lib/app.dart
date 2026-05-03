@@ -1,6 +1,3 @@
-// lib/app.dart
-// DragonFist — Root MaterialApp.router with theme and router configuration.
-
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'core/router/app_router.dart';
